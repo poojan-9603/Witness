@@ -1,0 +1,21 @@
+{
+  "name": "witness",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node src/app.js",
+    "dev":   "node --watch src/app.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.104.1",
+    "@slack/bolt": "^4.7.3",
+    "better-sqlite3": "^12.10.1",
+    "dotenv": "^17.4.2",
+    "node-cron": "^4.2.1"
+  }
+}
